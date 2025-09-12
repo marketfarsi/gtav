@@ -2622,10 +2622,10 @@
     "@monaco-editor/loader" "^1.3.2"
     prop-types "^15.7.2"
 
-"@n8tb1t/use-scroll-position@^2.0.3":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@n8tb1t/use-scroll-position/-/use-scroll-position-2.0.3.tgz#207c54d584285cac0954d556964f83cf5774940b"
-  integrity sha512-6GO4FHVJTMI4jbRHborzemuL6B319qh2cVLOLj8DApJhjyT71eLgANbQ4bNKSZ51zBm3uJ3WmqnyNF17eSsDyw==
+"@n8tb1t/use-scroll-position@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@n8tb1t/use-scroll-position/-/use-scroll-position-3.0.1.tgz#acae9c39eb2d7343eff7a00500d9388fa6d50a45"
+  integrity sha512-KA8eKxvAnGU5dGUmr7Gl48rVA1osR5sIG3X2sZXnjJ3uZJSRKNOt60TABvwuSMrFNJLURTMctRAYYqanOBFjJQ==
 
 "@next/bundle-analyzer@^13.3.1":
   version "13.4.4"
